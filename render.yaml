@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: assetflow-enterprise
+    runtime: node
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
